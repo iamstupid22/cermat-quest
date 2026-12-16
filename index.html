@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="Chytré a zábavné procvičování na přijímací zkoušky CERMAT.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Quest — CERMAT příprava</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-nav="home" aria-label="Quest – domů">
+        <span class="brand-mark">q<span>.</span></span>
+        <span class="brand-copy"><b>quest</b><small>CERMAT PREP</small></span>
+      </a>
+      <div class="side-label">MENU</div>
+      <nav class="side-nav" aria-label="Hlavní navigace">
+        <button class="nav-item active" data-nav="home"><span class="nav-icon">⌂</span><span>Domů</span></button>
+        <button class="nav-item" data-nav="practice"><span class="nav-icon">◎</span><span>Procvičování</span></button>
+        <button class="nav-item" data-nav="challenges"><span class="nav-icon">ϟ</span><span>Výzvy</span><span class="nav-dot"></span></button>
+        <button class="nav-item" data-nav="progress"><span class="nav-icon">▥</span><span>Můj postup</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-tip"><span class="tip-spark">✦</span><b>Malý krok.</b><br>Velký posun.</div>
+        <button class="profile-mini" data-nav="profile">
+          <span class="avatar" id="sideAvatar">S</span>
+          <span class="profile-mini-copy"><b id="sideName">Student</b><small id="sideLevel">Úroveň 1</small></span>
+          <span class="more">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">q<span>.</span></span><b>quest</b></div>
+        <div class="topbar-right">
+          <div class="streak-chip"><span>♨</span><b id="topStreak">0</b><small>DENNÍ SÉRIE</small></div>
+          <div class="xp-chip"><span class="xp-star">✦</span><b id="topXP">0</b><small>XP</small></div>
+          <button class="icon-btn" id="themeToggle" aria-label="Přepnout vzhled" title="Přepnout vzhled">◐</button>
+        </div>
+      </header>
+      <div id="view" class="view" aria-live="polite"></div>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Navigace">
+    <button class="active" data-nav="home"><span>⌂</span><small>Domů</small></button>
+    <button data-nav="practice"><span>◎</span><small>Trénink</small></button>
+    <button data-nav="challenges"><span>ϟ</span><small>Výzvy</small></button>
+    <button data-nav="progress"><span>▥</span><small>Postup</small></button>
+    <button data-nav="profile"><span>◉</span><small>Profil</small></button>
+  </nav>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
